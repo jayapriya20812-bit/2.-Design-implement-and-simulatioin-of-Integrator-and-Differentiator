@@ -63,26 +63,35 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1122" alt="image" src="https://github.com/user-attachments/assets/44e457bf-d897-47df-b841-8e7a5e2bfabf" />
 
 
   **MODEL GRAPH:**
+<img width="1512" height="1600" alt="image" src="https://github.com/user-attachments/assets/af7be239-6ab5-453b-802d-8a13fbabecb9" />
 
 
   **TABULATION:**
- 
+<img width="1600" height="864" alt="image" src="https://github.com/user-attachments/assets/e31bd275-01fc-4908-8a73-a825d995e6fa" />
 
-**MODEL CALCULATION:**
+
+**GRAPH:**
+<img width="1233" height="1600" alt="image" src="https://github.com/user-attachments/assets/9ae50ebc-8ac3-4dec-994e-f699d222c5c3" />
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="864" alt="image" src="https://github.com/user-attachments/assets/3a2c5a90-c956-403c-b5e3-1e2558126b55" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="864" alt="image" src="https://github.com/user-attachments/assets/2fdbe40e-4b2e-4035-b4e9-097be935efe8" />
 
 
   **TABULATION:**
+<img width="1600" height="864" alt="image" src="https://github.com/user-attachments/assets/07b07df5-72dd-4b6a-b736-b2fa4d205c14" />
 
- 
+   **GRAPH:**
+<img width="1196" height="1600" alt="image" src="https://github.com/user-attachments/assets/59d16f4e-fba5-42dc-9cc0-091f25969b7b" />
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -95,7 +104,9 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+  <img width="1221" height="1600" alt="image" src="https://github.com/user-attachments/assets/972d24d2-f63c-4f32-b20a-76cd4e6d7702" />
+<img width="1114" height="1600" alt="WhatsApp Image 2026-12-10 at 12 55 33 PM" src="https://github.com/user-attachments/assets/89c80a4f-2a92-45de-8072-6474b2103c62" />
+
 
 **RESULT:**
 Thus the Integrator and Differentiator are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
