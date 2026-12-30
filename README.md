@@ -63,34 +63,34 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
-<img width="1600" height="1122" alt="image" src="https://github.com/user-attachments/assets/44e457bf-d897-47df-b841-8e7a5e2bfabf" />
+<img width="1280" height="879" alt="WhatsApp Image 2026-12-30 at 1 10 46 PM" src="https://github.com/user-attachments/assets/6d084c03-03af-4666-902b-2a42a84d4169" />
 
 
   **MODEL GRAPH:**
-<img width="1512" height="1600" alt="image" src="https://github.com/user-attachments/assets/af7be239-6ab5-453b-802d-8a13fbabecb9" />
+<img width="1173" height="1280" alt="WhatsApp Image 2026-12-30 at 1 10 46 PM (1)" src="https://github.com/user-attachments/assets/ba35d91f-34f9-44e5-8b4d-9497ab881bb1" />
 
 
   **TABULATION:**
-<img width="1600" height="864" alt="image" src="https://github.com/user-attachments/assets/e31bd275-01fc-4908-8a73-a825d995e6fa" />
+<img width="1280" height="586" alt="WhatsApp Image 2026-12-30 at 1 10 47 PM" src="https://github.com/user-attachments/assets/25ec2128-47a7-4352-aec0-04cfc942fc45" />
 
 
 **GRAPH:**
-<img width="1233" height="1600" alt="image" src="https://github.com/user-attachments/assets/9ae50ebc-8ac3-4dec-994e-f699d222c5c3" />
+<img width="1030" height="1280" alt="WhatsApp Image 2026-12-30 at 1 10 47 PM (1)" src="https://github.com/user-attachments/assets/452703e6-825c-4a99-b34f-808859013729" />
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
-<img width="1600" height="864" alt="image" src="https://github.com/user-attachments/assets/3a2c5a90-c956-403c-b5e3-1e2558126b55" />
+<img width="1280" height="683" alt="WhatsApp Image 2026-12-30 at 1 12 16 PM" src="https://github.com/user-attachments/assets/bf14f724-cc18-4281-a89e-5974402ae32f" />
 
 
   **MODEL GRAPH:**
-<img width="1600" height="864" alt="image" src="https://github.com/user-attachments/assets/2fdbe40e-4b2e-4035-b4e9-097be935efe8" />
+<img width="1224" height="1280" alt="WhatsApp Image 2026-12-30 at 1 12 17 PM" src="https://github.com/user-attachments/assets/16f87f6d-7964-432f-8730-92db9c8d6ef9" />
 
 
   **TABULATION:**
-<img width="1600" height="864" alt="image" src="https://github.com/user-attachments/assets/07b07df5-72dd-4b6a-b736-b2fa4d205c14" />
+<img width="1280" height="579" alt="WhatsApp Image 2026-12-30 at 1 12 17 PM (1)" src="https://github.com/user-attachments/assets/7cfc6845-67f4-4ce0-a894-fbfa0cd3c966" />
 
    **GRAPH:**
-<img width="1196" height="1600" alt="image" src="https://github.com/user-attachments/assets/59d16f4e-fba5-42dc-9cc0-091f25969b7b" />
+<img width="1086" height="1280" alt="WhatsApp Image 2026-12-30 at 1 12 18 PM" src="https://github.com/user-attachments/assets/d90d98ee-8ae6-44e2-b603-9f6d2cf3b5d3" />
 
 
 **LT-SPICE Tool:PROCEDURE:**
@@ -104,8 +104,8 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  <img width="1221" height="1600" alt="image" src="https://github.com/user-attachments/assets/972d24d2-f63c-4f32-b20a-76cd4e6d7702" />
-<img width="1114" height="1600" alt="WhatsApp Image 2026-12-10 at 12 55 33 PM" src="https://github.com/user-attachments/assets/89c80a4f-2a92-45de-8072-6474b2103c62" />
+<img width="1046" height="1280" alt="WhatsApp Image 2026-12-30 at 1 14 00 PM" src="https://github.com/user-attachments/assets/5d4468bb-0eb9-4fc1-81a6-604de15022ff" />
+<img width="905" height="1280" alt="WhatsApp Image 2026-12-30 at 1 14 00 PM (1)" src="https://github.com/user-attachments/assets/31cfd84c-fe6b-49d6-aae4-97f35f935461" />
 
 
 **RESULT:**
